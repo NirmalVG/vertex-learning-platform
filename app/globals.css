@@ -10,11 +10,13 @@
 
 @theme inline {
   /* ── Colors: Primary ── */
+  --color-primary-600: #EA580C;
   --color-primary-500: #F97316;
   --color-primary-400: #FB923C;
   --color-primary-300: #FDBA74;
   --color-primary-200: #FED7AA;
   --color-primary-100: #FFEDD5;
+  --color-primary-50: #FFF7ED;
 
   /* ── Colors: Neutral ── */
   --color-neutral-900: #0F172A;
